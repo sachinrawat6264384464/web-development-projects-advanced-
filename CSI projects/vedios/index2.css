@@ -1,0 +1,45 @@
+*{
+margin: 0%;
+padding: 0%;
+box-sizing:border-box ;
+}   
+body{
+width: 100%;
+min-height: 100vh;
+background-color: black;
+color: aliceblue;
+display: flex;
+align-items: center;
+justify-content:center;
+}
+
+.box{
+width:40vw ;
+height: 20vh;
+background-color: aqua;
+
+position: absolute;
+z-index: -1;
+animation: hh 2s linear infinite;
+transform-origin: center;
+overflow: hidden;
+}
+
+.box2{
+width: 30vw;
+height: 30vh;
+background-color: aquamarine;
+text-align: center;
+display: grid;
+align-items: center;
+justify-content: center;
+overflow: hidden;
+}
+@keyframes hh {
+    from{
+    transform: rotate(0deg);
+    }
+    to{
+     transform: rotate(360deg);
+    }
+}

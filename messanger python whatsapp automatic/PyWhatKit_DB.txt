@@ -1,0 +1,35 @@
+Date: 29/12/2025
+Time: 0:57
+Phone Number: +8319694592
+Message: Hello! This is an automated WhatsApp message sent from Python.
+--------------------
+Date: 29/12/2025
+Time: 0:57
+Phone Number: +7974935758
+Message: Hello! This is an automated WhatsApp message sent from Python.
+--------------------
+Date: 29/12/2025
+Time: 0:58
+Phone Number: +6264384464
+Message: Hello! This is an automated WhatsApp message sent from Python.
+--------------------
+Date: 29/12/2025
+Time: 0:59
+Phone Number: +8319694592
+Message: Hello! This is an automated WhatsApp message sent from Python.
+--------------------
+Date: 29/12/2025
+Time: 1:0
+Phone Number: +7974935758
+Message: Hello! This is an automated WhatsApp message sent from Python.
+--------------------
+Date: 29/12/2025
+Time: 1:0
+Phone Number: +6264384464
+Message: Hello! This is an automated WhatsApp message sent from Python.
+--------------------
+Date: 29/12/2025
+Time: 1:2
+Phone Number: +7974935758.0
+Message: Hello! This is an automated WhatsApp message sent from Python.
+--------------------

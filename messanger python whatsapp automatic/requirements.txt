@@ -1,0 +1,7 @@
+twilio
+python-dotenv
+pywhatkit
+keyboard
+requests
+pandas
+openpyxl

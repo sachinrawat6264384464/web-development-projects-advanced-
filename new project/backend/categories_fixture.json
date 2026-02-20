@@ -1,0 +1,82 @@
+[
+    {
+        "model": "inventory.category",
+        "pk": 1,
+        "fields": {
+            "name": "Electronics",
+            "description": "Electronic items and gadgets"
+        }
+    },
+    {
+        "model": "inventory.category",
+        "pk": 2,
+        "fields": {
+            "name": "Clothing",
+            "description": "Apparel and fashion items"
+        }
+    },
+    {
+        "model": "inventory.category",
+        "pk": 3,
+        "fields": {
+            "name": "Food & Beverages",
+            "description": "Food products and drinks"
+        }
+    },
+    {
+        "model": "inventory.category",
+        "pk": 4,
+        "fields": {
+            "name": "Furniture",
+            "description": "Home and office furniture"
+        }
+    },
+    {
+        "model": "inventory.category",
+        "pk": 5,
+        "fields": {
+            "name": "Books",
+            "description": "Books and publications"
+        }
+    },
+    {
+        "model": "inventory.category",
+        "pk": 6,
+        "fields": {
+            "name": "Toys",
+            "description": "Toys and games"
+        }
+    },
+    {
+        "model": "inventory.category",
+        "pk": 7,
+        "fields": {
+            "name": "Sports",
+            "description": "Sports equipment and accessories"
+        }
+    },
+    {
+        "model": "inventory.category",
+        "pk": 8,
+        "fields": {
+            "name": "Beauty & Health",
+            "description": "Beauty and health products"
+        }
+    },
+    {
+        "model": "inventory.category",
+        "pk": 9,
+        "fields": {
+            "name": "Automotive",
+            "description": "Auto parts and accessories"
+        }
+    },
+    {
+        "model": "inventory.category",
+        "pk": 10,
+        "fields": {
+            "name": "Office Supplies",
+            "description": "Office and stationery items"
+        }
+    }
+]

@@ -1,0 +1,126 @@
+/* ================= RESET ================= */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ================= MAIN CONTAINER ================= */
+.box1 {
+  width: 90%;
+  max-width: 1200px;
+  margin: 2rem auto;
+  border-radius: 20px;
+  padding-bottom: 2rem;
+
+  border: 4px solid rgba(255,200,120,0.8);
+  background-color: rgba(10, 10, 10, 0.4);
+  box-shadow: 
+    0 0 25px rgba(255,180,70,0.4),
+    inset 0 0 25px rgba(255,200,120,0.2);
+}
+
+/* ================= MAIN HEADING ================= */
+.main-heading {
+  text-align: center;
+  font-size: clamp(2.5rem, 8vw, 6rem);
+  margin-top: 2rem;
+  font-weight: 700;
+  color: #2ecc71;
+  text-shadow: 4px 2px 3px rgb(148, 148, 14);
+}
+
+/* ================= TITLE CARD ================= */
+.title-card {
+  width: 90%;
+  max-width: 550px;
+  margin: 2rem auto;
+  padding: 1.5rem;
+
+  text-align: center;
+  border-radius: 20px;
+}
+
+.title-card h2 {
+  color: yellow;
+  font-size: clamp(1.8rem, 5vw, 3rem);
+}
+
+/* ================= REVIEWS ================= */
+.reviews {
+  width: 100%;
+  margin: auto;
+  padding: 1rem;
+  background: rgba(255,255,255,0.06);
+  overflow: hidden;
+}
+
+/* ================= MARQUEE ================= */
+.marquee {
+  width: 100%;
+  overflow: hidden;
+}
+
+.marquee-content {
+  display: flex;
+  gap: 1rem;
+  width: max-content;
+  animation: scrollLeft 22s linear infinite;
+}
+
+.marquee-content:hover {
+  animation-play-state: paused;
+}
+
+/* ================= ANIMATION ================= */
+@keyframes scrollLeft {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+/* ================= REVIEW CARD ================= */
+.ti-review-item {
+  min-width: 220px;
+  height: 110px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 14px;
+  color: white;
+  font-size: 1rem;
+  box-shadow: 0 5px 12px rgba(0,0,0,0.3);
+}
+
+/* ================= TABLET ================= */
+@media (max-width: 768px) {
+  .box1 {
+    width: 95%;
+  }
+
+  .ti-review-item {
+    min-width: 180px;
+    height: 100px;
+  }
+}
+
+/* ================= MOBILE ================= */
+@media (max-width: 480px) {
+  .box1 {
+    width: 96%;
+  }
+
+  .main-heading {
+    font-size: 2.2rem;
+  }
+
+  .ti-review-item {
+    min-width: 140px;
+    height: 90px;
+    font-size: 0.9rem;
+  }
+}

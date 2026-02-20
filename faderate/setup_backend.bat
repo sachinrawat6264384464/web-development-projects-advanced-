@@ -1,0 +1,13 @@
+@echo off
+echo Creating backend directory...
+mkdir backend
+cd backend
+echo Creating venv...
+python -m venv venv
+echo Activating venv and installing requirements...
+call venv\Scripts\activate.bat
+pip install django djangorestframework django-cors-headers pandas scikit-learn numpy
+echo Creating Django Project...
+django-admin startproject config .
+python manage.py startapp core
+echo Backend setup complete.

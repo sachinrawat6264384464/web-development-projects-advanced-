@@ -1,0 +1,4 @@
+C:\Program Files\nodejs\npm
+C:\Program Files\nodejs\npm.cmd
+C:\Users\Dell 5490T\AppData\Roaming\npm\npm
+C:\Users\Dell 5490T\AppData\Roaming\npm\npm.cmd

@@ -1,0 +1,118 @@
+/* ===== TOP BAR ===== */
+.top-bar {
+  width: 100%;
+  position: absolute;
+  top: 0;
+  display: flex;
+  justify-content: center;
+  padding-top: 20px;
+  z-index: 10;
+}
+
+/* ===== NAV PILL ===== */
+.nav-pill {
+  padding: 12px 40px;
+  border-radius: 999px;
+  background: rgba(0,0,0,.65);
+  border: 1px solid rgba(229,192,123,.7);
+  box-shadow: 0 0 25px rgba(229,192,123,.6);
+  backdrop-filter: blur(14px);
+  display: flex;
+  align-items: center;
+  gap: 32px;
+}
+
+/* ===== LINKS ===== */
+.nav-links {
+  display: flex;
+  gap: 32px;
+}
+
+.nav-links a {
+  color: #e5c07b;
+  text-decoration: none;
+}
+
+/* ===== HAMBURGER ===== */
+.hamburger {
+  display: none;
+  width: 34px;
+  height: 26px;
+  flex-direction: column;
+  justify-content: center;
+  gap: 5px;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+.hamburger span {
+  height: 3px;
+  background: #e5c07b;
+  border-radius: 5px;
+}
+
+/* ===== MOBILE MENU ===== */
+.mobile-menu {
+  position: fixed;
+  top: 0;
+  right: -260px;
+  width: 260px;              /* ✅ reduced width */
+  height: 100vh;
+  background: rgba(0,0,0,.92);
+  backdrop-filter: blur(12px);
+  padding: 90px 26px;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  transition: right .35s ease;
+  z-index: 2000;
+}
+
+.mobile-menu.open {
+  right: 0;
+}
+
+/* 🔥 FORCE COLOR (NO BLUE EVER) */
+.mobile-menu a,
+.mobile-menu a:visited,
+.mobile-menu a:hover,
+.mobile-menu a:active {
+  color: #e5c07b;
+  text-decoration: none;
+  font-size: 1.05rem;
+}
+
+/* ===== CLOSE BUTTON ===== */
+.close-menu {
+  position: absolute;
+  top: 18px;
+  right: 18px;
+  font-size: 1.8rem;
+  background: none;
+  border: none;
+  color: #e5c07b;
+  cursor: pointer;
+}
+
+/* ===== MOBILE ONLY ===== */
+@media (max-width: 900px) {
+
+  .nav-links {
+    display: none;
+  }
+
+  .hamburger {
+    display: inline-flex;
+  }
+
+  .nav-pill {
+    background: transparent;
+    border: none;
+    box-shadow: none;
+    backdrop-filter: none;
+    width: 100%;
+    justify-content: flex-end;
+    padding: 12px 18px;
+  }
+}

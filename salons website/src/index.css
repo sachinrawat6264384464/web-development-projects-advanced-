@@ -1,0 +1,47 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer components {
+    .glass {
+        @apply bg-white/70 backdrop-blur-md border border-white/30;
+    }
+
+    .glass-dark {
+        @apply bg-premium-deep/40 backdrop-blur-md border border-white/10;
+    }
+
+    .text-gradient {
+        @apply bg-gradient-to-r from-premium-purple to-premium-pink bg-clip-text text-transparent;
+    }
+}
+
+:root {
+    scroll-behavior: smooth;
+}
+
+body {
+    @apply font-outfit bg-[#ffffff] text-gray-800 antialiased transition-colors duration-500;
+}
+
+.dark body {
+    @apply bg-[#000000] text-gray-100;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: theme('colors.premium.grey');
+}
+
+::-webkit-scrollbar-thumb {
+    background: theme('colors.premium.pink');
+    border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: theme('colors.premium.purple');
+}

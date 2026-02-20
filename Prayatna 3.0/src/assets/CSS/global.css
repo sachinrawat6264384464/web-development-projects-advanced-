@@ -1,0 +1,227 @@
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Playfair+Display:wght@400;500;600;700&family=Lora:wght@400;500;600&display=swap');
+
+html {
+  scroll-behavior: smooth;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Cinzel", serif;
+  background: #000;
+  color: #f6e7c1;
+  overflow-x: hidden;
+}
+
+.hero {
+  min-height: 100vh;
+  width: 100%;
+  background-image: url("/Assets/Images/1.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+}
+
+.intro-section {
+  position: relative;
+  width: 100%;
+  min-height: 100vh;
+  background-image: url("/Assets/Images/2.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  padding: 4rem 1.5rem 3rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.intro-section::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 140px;
+  background: linear-gradient(to bottom,
+      rgba(0, 0, 0, 0.7),
+      rgba(0, 0, 0, 0.45),
+      rgba(0, 0, 0, 0));
+  pointer-events: none;
+  z-index: 1;
+}
+
+.intro-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.45);
+  pointer-events: none;
+}
+
+.intro-inner {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  max-width: 1300px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 2.5rem;
+}
+
+.intro-inner .intro-card:first-child {
+  width: 92%;
+  max-width: 1250px;
+  margin: 2rem auto 2.5rem;
+  background: rgba(0, 0, 0, 0.9);
+  border: 2px solid #e5a53d;
+  border-radius: 22px;
+  padding: 2.5rem 2rem;
+  color: #f6e7c1;
+  box-shadow: 0 0 28px rgba(0, 0, 0, 0.9);
+}
+
+.intro-title {
+  font-size: 2.4rem;
+  font-family: "Playfair Display", serif;
+  text-align: center;
+  margin: 0 0 1.8rem;
+  color: #f7dba0;
+}
+
+.intro-card p {
+  text-align: justify;
+  text-justify: inter-word;
+  font-family: "Lora", serif;
+  margin-bottom: 1rem;
+  line-height: 1.95;
+  font-size: 1.15rem;
+  color: #e9d7a7;
+}
+
+.three-box-section {
+  width: 100%;
+  padding-top: 2.2rem;
+  padding-bottom: 2.5rem;
+  display: flex;
+  justify-content: center;
+}
+
+.info-grid {
+  display: flex;
+  gap: 1.4rem;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.info-card {
+  flex: 1 1 33%;
+  padding: 1.7rem 1rem;
+  background: radial-gradient(circle at top, rgba(229, 165, 61, 0.12) 0, rgba(0, 0, 0, 0.94) 55%);
+  border-radius: 24px;
+  border: 1px solid rgba(229, 165, 61, 0.9);
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.9);
+  position: relative;
+  transition: transform .25s ease, box-shadow .25s ease, border-color .25s ease;
+  will-change: transform;
+  background: rgba(0, 0, 0, 0.88);
+}
+
+.info-card:hover {
+  transform: translateY(-10px) !important;
+  box-shadow: 0 26px 55px rgba(0, 0, 0, 0.95);
+  border-color: #ffd27b;
+}
+
+.info-card-title {
+  font-family: "Cinzel", serif;
+  font-size: 1.85rem;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  text-align: center;
+  color: #f5d9a6;
+  margin-bottom: 2.5rem;
+}
+
+.info-card p {
+  font-family: "Marcellus", serif;
+  font-size: 1.08rem;
+  line-height: 1.74;
+  text-align: justify;
+  color: #f0ddaa;
+  margin-bottom: 0.75rem;
+}
+
+.info-card p:first-of-type {
+  color: #ffebbc;
+}
+
+.cards-animate {
+  position: relative;
+}
+
+.cards-animate .info-card {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: transform 0.8s ease, opacity 0.8s ease;
+}
+
+.cards-animate .info-card:nth-child(1) {
+  transform: translateX(90px) translateY(40px) scale(0.96);
+  z-index: 1;
+}
+
+.cards-animate .info-card:nth-child(2) {
+  transform: translateY(40px) scale(0.98);
+  z-index: 2;
+}
+
+.cards-animate .info-card:nth-child(3) {
+  transform: translateX(-90px) translateY(40px) scale(0.96);
+  z-index: 1;
+}
+
+.cards-animate.cards-in-view .info-card {
+  opacity: 1;
+  transform: translateX(0) translateY(0) scale(1);
+}
+
+.cards-animate.cards-in-view .info-card:nth-child(1) {
+  transition-delay: 0.05s;
+}
+
+.cards-animate.cards-in-view .info-card:nth-child(2) {
+  transition-delay: 0.15s;
+}
+
+.cards-animate.cards-in-view .info-card:nth-child(3) {
+  transition-delay: 0.25s;
+}
+
+.intro-inner {
+  max-width: 1400px;
+}
+
+.info-grid {
+  display: flex;
+  gap: 2rem;
+  width: 100%;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.info-card {
+  flex: 0 0 32%;
+}
+
